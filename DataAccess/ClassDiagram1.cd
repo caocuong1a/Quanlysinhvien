@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="DataAccess.BaseFunction&lt;T&gt;" Collapsed="true">
+    <Position X="8.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAAAAAAAAAAACAAAEIAAAAAgAAAAAAQAA=</HashCode>
+      <FileName>BaseFunction.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.BiThuDoan" Collapsed="true">
+    <Position X="9" Y="9" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\BiThuDoan.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Condition" Collapsed="true">
+    <Position X="21" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQACAACAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\Condition.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.ConNguoi" Collapsed="true">
+    <Position X="7.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAACAAAAAQAAQAACAAGAAAAACAAAAAAAAAIAI=</HashCode>
+      <FileName>Objects\ConNguoi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.DataAccessControls" Collapsed="true">
+    <Position X="22.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAgAAAAA=</HashCode>
+      <FileName>Objects\DataAccessControls.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.DiaChi" Collapsed="true">
+    <Position X="24.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAEAAAAAAAIAAAAAABAAAEAA=</HashCode>
+      <FileName>Objects\DiaChi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.ChiTietDiemRenLuyen" Collapsed="true">
+    <Position X="19.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAb+AQAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\DiemRenLuyen\ChiTietDiemRenLuyen.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.DiemRenLuyen" Collapsed="true">
+    <Position X="19.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAEAIAAAAAAAgDACAAIQ=</HashCode>
+      <FileName>Objects\DiemRenLuyen\DiemRenLuyen.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.GiangVien" Collapsed="true">
+    <Position X="10" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EABEEAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAA=</HashCode>
+      <FileName>Objects\GiangVien.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.GVCN" Collapsed="true">
+    <Position X="11.25" Y="9" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAA=</HashCode>
+      <FileName>Objects\GVCN.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.HoatDongPhongTrao" Collapsed="true">
+    <Position X="21" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAACAAiAAIAAACAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\HoatDongPhongTrao\HoatDongPhongTrao.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.KhaoSat" Collapsed="true">
+    <Position X="22.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAAAAAAAAAAAACAAAAAAAAAQAAAAAA=</HashCode>
+      <FileName>Objects\KhaoSat\KhaoSat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.LopHoc" Collapsed="true">
+    <Position X="24.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAIAAACAAIA=</HashCode>
+      <FileName>Objects\LopHoc\LopHoc.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.SinhVien" Collapsed="true">
+    <Position X="4.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAIAAAAAAAIAAAAAAAAAAAAAABAAAEAAAAA=</HashCode>
+      <FileName>Objects\SinhVien\SinhVien.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.TaiKhoan" Collapsed="true">
+    <Position X="19.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAAAAAAAAAAQAAAAAAAAAAAAACAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\TaiKhoan.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.TaiNguyen" Collapsed="true">
+    <Position X="21" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAAAgAgAIAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\TaiNguyenHocTap\TaiNguyen.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.ThongBao" Collapsed="true">
+    <Position X="22.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAAAgACAABAAAAAAAAAAAAAAAAAAMA=</HashCode>
+      <FileName>Objects\ThongBao\ThongBao.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.TroLyGiaoVu" Collapsed="true">
+    <Position X="6.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\TroLyGiaoVu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.YKien" Collapsed="true">
+    <Position X="24.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAEAAAAAAAAAQAAAAAAAAAAgAAIAAA=</HashCode>
+      <FileName>Objects\YKien\YKien.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Objects.QuanLyDiemRenLuyen">
+    <Position X="10" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAZAAAAAAAAAAAAAAAAAAACAAAEIAACAAgAAAAACQAA=</HashCode>
+      <FileName>Objects\DiemRenLuyen\QuanLyDiemRenLuyen.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Objects.QuanLyHoatDongPhongTrao">
+    <Position X="14.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAIAAAAAAAAAAAQACAAEEIAAAAAgAAAAAAQQA=</HashCode>
+      <FileName>Objects\HoatDongPhongTrao\QuanLyHoatDongPhongTrao.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Objects.QuanLyKhaoSat">
+    <Position X="1" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAAAAAAAAAAACAAAEIAAAAAgAAAAAAQAA=</HashCode>
+      <FileName>Objects\KhaoSat\QuanLyKhaoSat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Objects.QuanLyLopHoc">
+    <Position X="3.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAAAAAAAAAAACAAAEIAAAAAgAAAAAAQAA=</HashCode>
+      <FileName>Objects\LopHoc\QuanLyLopHoc.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Objects.QuanLySinhVien">
+    <Position X="5.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAAAAAAAAAAACAAAEIAAAAAgAAAAAAQAA=</HashCode>
+      <FileName>Objects\SinhVien\QuanLySinhVien.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Objects.QuanLyTaiNguyenHocTap">
+    <Position X="7.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAAAAAAAAAAACAAAEIAAAAAgAAAAAAQAA=</HashCode>
+      <FileName>Objects\TaiNguyenHocTap\QuanLyTaiNguyenHocTap.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Objects.QuanLyThongBao">
+    <Position X="12.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAAAAAAAAAAAAAAACAAAEIAAAAAgAAAAAAQAA=</HashCode>
+      <FileName>Objects\ThongBao\QuanLyThongBao.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DataAccess.Objects.QuanLyYKien">
+    <Position X="16.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAYAAAAAABgAABAAAAAAAACAAAEIAAAAAgAAAAAAQAA=</HashCode>
+      <FileName>Objects\YKien\QuanLyYKien.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="DataAccess.GioiTinh" Collapsed="true">
+    <Position X="22.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAAIAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\ConNguoi.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="DataAccess.TonGiao" Collapsed="true">
+    <Position X="24.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAQAAgAAQEAACAAAAAQAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\ConNguoi.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="DataAccess.XếpLoạiRL" Collapsed="true">
+    <Position X="19.25" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACIAAAAAAAAAAAAAAAAAABIAAAIAEAAA=</HashCode>
+      <FileName>Objects\DiemRenLuyen\DiemRenLuyen.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="DataAccess.HọcKỳ" Collapsed="true">
+    <Position X="19.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAIAAAAAAA=</HashCode>
+      <FileName>Objects\DiemRenLuyen\DiemRenLuyen.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="DataAccess.BộMôn" Collapsed="true">
+    <Position X="19.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAQIA=</HashCode>
+      <FileName>Objects\GiangVien.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="DataAccess.HọcVị" Collapsed="true">
+    <Position X="21" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAGAAAAAAAAAAAAAAAAAQAAAAAAEAAAAAAABAAA=</HashCode>
+      <FileName>Objects\GiangVien.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="DataAccess.HọcHàm" Collapsed="true">
+    <Position X="24.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAQAAAAAAAAAABAAAAAAEAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\GiangVien.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="DataAccess.LoaiTaiKhoan" Collapsed="true">
+    <Position X="22.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACAABAAEAAAAAAAAAAAAAAAAAAAAEAAE=</HashCode>
+      <FileName>Objects\TaiKhoan.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="DataAccess.ĐộƯuTiên" Collapsed="true">
+    <Position X="21" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\ThongBao\ThongBao.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
